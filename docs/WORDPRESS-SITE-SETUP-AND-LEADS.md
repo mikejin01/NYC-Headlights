@@ -1,1 +1,1 @@
-/Users/mikejin/Documents/GitHub/iDeal Auto/iDeal Auto Collision/docs/WORDPRESS-SITE-SETUP-AND-LEADS.md
+../../../iDeal Auto/iDeal Auto Collision/docs/XO-WORDPRESS-SITE-SETUP-AND-LEADS.md
